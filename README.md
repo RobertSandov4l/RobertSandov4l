@@ -1,16 +1,24 @@
-## Hi there 👋
+# Roberto "ElCastaVal" Sandoval
 
-<!--
-**RobertSandov4l/RobertSandov4l** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**PR Manager & Admin de Juego Hispano y Comunidad en Español · Creador de CuratorFix**
 
-Here are some ideas to get you started:
+Conecto desarrolladores, publishers y editoras con la comunidad hispanohablante de Steam. Soy la mano derecha de Rundull, dueño y CEO de Juego Hispano y SteamSP.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Sitio: https://robertsandov4l.github.io/
+- Portafolio: https://robertsandov4l.github.io/portafolio/
+- Redes: https://robertsandov4l.github.io/redes/
+- Todos mis enlaces: https://beacons.ai/elcastaval
+- Contacto PR: pr@juegohispano.com
+- Apoyo voluntario: https://ko-fi.com/elcastaval
+
+## Proyectos destacados
+
+- **CuratorFix**: gestor gratuito de reseñas para Mentores de Steam. https://robertsandov4l.github.io/curatorfix-elcastaval/
+- **Juego Hispano Ofertas**: bot de ofertas y juegos gratis de Steam para Discord.
+- **Steam Curator RSS**: feed RSS de reseñas del Mentor Comunidad en Español.
+
+## Comunidades
+
+- Juego Hispano: https://juegohispano.com/
+- Mentor Comunidad en Español: https://store.steampowered.com/curator/9753302/
+- Grupo de Steam: https://steamcommunity.com/groups/comuespanol
